@@ -1,0 +1,10 @@
+{
+  "description": "This responsive web app helps users learn Italian through interactive quizzes, clear summaries, and organized topics, enhancing language skills effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

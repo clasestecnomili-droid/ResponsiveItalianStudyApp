@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark, .dark *));
+
+:root {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+}
+
+/* Hide scrollbar by default */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: transparent; border-radius: 3px; }
+*:hover::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); }
+
+/* Print styles */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    page-break-after: always;
+    width: 210mm;
+    min-height: 270mm;
+    padding: 15mm 18mm;
+    box-sizing: border-box;
+    background: white !important;
+    color: black !important;
+  }
+  .print-sheet table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  .print-sheet th, .print-sheet td {
+    border: 1px solid #ccc;
+    padding: 4pt 8pt;
+    text-align: left;
+  }
+  .print-sheet th {
+    background: #f0f0f0 !important;
+    font-weight: 600;
+  }
+  .print-header {
+    border-bottom: 2pt solid #C85A2A;
+    margin-bottom: 12pt;
+    padding-bottom: 8pt;
+  }
+}
